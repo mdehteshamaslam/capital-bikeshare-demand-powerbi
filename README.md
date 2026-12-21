@@ -5,7 +5,8 @@
 **Historical measurement period:** 1 January 2011 – 31 December 2012  
 **Location:** Capital Bikeshare network, Washington, DC, USA  
 **Project date:** 21 December 2026  
-**Main deliverable:** Open `bikeshare-demand-dashboard.html` in a modern browser. No installation or network connection needed to use the dashboard.
+**Live dashboard:** [Launch the interactive dashboard](https://mdehteshamaslam.github.io/capital-bikeshare-demand-powerbi/bikeshare-demand-dashboard.html) — no download needed.  
+**Offline option:** Open `bikeshare-demand-dashboard.html` in a modern browser. No installation or network connection needed.
 
 ![Capital Bikeshare dashboard static reference](bikeshare-dashboard-preview.png)
 
